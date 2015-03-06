@@ -11,6 +11,7 @@
 - Postings
 - Video Listing [Bart]
 - Meetup History / Notes [Bart]
+- Request for speakers / suggest
 
 ## Meetup
 
