@@ -9,7 +9,8 @@
 - Job Listings
 - "Grab a Coffee"
 - Postings
-- Video listing
+- Video Listing [Bart]
+- Meetup History / Notes [Bart]
 
 ## Meetup
 
