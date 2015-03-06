@@ -7,8 +7,6 @@
 
 ## Locking down features / roadmap
 
-- TODO /
-
 - News
 - Upcoming Events
 - HTML / CSS / JavaScript framework overview
