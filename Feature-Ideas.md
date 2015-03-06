@@ -1,6 +1,6 @@
 ## Website
 
-- News
+- News + Updates [Victor]
 - Upcoming Events
 - HTML / CSS / JavaScript framework overview
 - Tutorials & Guides (e.g. Tagtree.io style interactive coding)
