@@ -16,6 +16,7 @@
 - Job Listings
 - "Grab a Coffee"
 - Postings
+- Video listing
 
 ## Feature Preferences + Process
 
