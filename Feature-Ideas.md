@@ -4,7 +4,7 @@
 - Upcoming Events
 - HTML / CSS / JavaScript framework overview
 - Tutorials & Guides (e.g. Tagtree.io style interactive coding)
-- Profiles (What you are learning, what you know, what you do...140 character updates)
+- Profiles (What you are learning, what you know, what you do...140 character updates) [Kevin]
 - Stacks / frameworks you've experience with
 - Job Listings
 - "Grab a Coffee"
